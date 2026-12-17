@@ -1,0 +1,6 @@
+run                       , inputs             , changed                               , val_dislike_f1, test_auc, test_dislike_f1
+mazen_nn                  , Review Text        , baseline: TF-IDF + neural network     ,          0.782,    0.969,           0.765
+run1_tf-idf_logistic      , Review Text        , neural network -> logistic regression ,          0.772,    0.967,           0.765
+run2_added title to tf-idf, Review Text + Title, + title (own TF-IDF)                  ,          0.844,    0.979,           0.816
+run4a_minilm_body         , Review Text        , TF-IDF body -> MiniLM body            ,          0.663,    0.918,           0.604
+run4b_minilm_body_title   , Review Text + Title, TF-IDF body+title -> MiniLM body+title,          0.776,    0.962,           0.748

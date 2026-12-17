@@ -2,3 +2,7 @@
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+
+# clothing-reviews: dataset and cached embeddings stay local
+clothing-reviews/*E-Commerce Reviews.csv
+clothing-reviews/*.npz
